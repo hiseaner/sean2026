@@ -1,6 +1,8 @@
 # Shazao（沙枣）
 
-Windows 原生 Markdown 编辑器。约 8.37MB 单 EXE 程序。
+Windows 原生 Markdown 编辑器。约 8~12MB 单 EXE / 便携包。
+
+![Shazao 界面截图](https://h2cdn.appinn.me/optimized/3X/d/e/def83c145550ecd2a0deca2e9b0b902b9f21fc55_2_1024x716.jpeg)
 
 ## 主要功能
 
@@ -14,10 +16,21 @@ Windows 原生 Markdown 编辑器。约 8.37MB 单 EXE 程序。
 
 ## 特点
 
-- 体积小（约 8.37MB），单文件可执行程序
+- 体积小，单文件可执行程序
 - 内存占用较低
 - 打开即用，落笔即写
 - 适合日常 Markdown 阅读与写作
+
+## 下载
+
+**当前版本：v0.7.8**
+
+- **单文件 EXE**：https://github.com/yakoye/Shazao-markdown/releases/download/v0.7.8/Shazao-markdown.exe
+- **便携压缩包**：https://github.com/yakoye/Shazao-markdown/releases/download/v0.7.8/Shazao-v0.7.8-win64.zip
+- **发布页**：https://github.com/yakoye/Shazao-markdown/releases/latest
+- **校验文件**：https://github.com/yakoye/Shazao-markdown/releases/download/v0.7.8/SHA256SUMS-v0.7.8.txt
+
+支持系统：Windows 10 / 11（64 位）
 
 ## 说明
 
