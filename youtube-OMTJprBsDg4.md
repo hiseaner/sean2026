@@ -1,11 +1,23 @@
 # 荒野獨居丹麥第十季全集精講
 
-**YouTube 视频链接**：https://www.youtube.com/watch?v=OMTJprBsDg4
+**YouTube 视频**：https://www.youtube.com/watch?v=OMTJprBsDg4
 
 **频道**：宝藏猎人  
-**发布时间**：约 2026年11月  
-**观看量**：约 8.5万  
-**点赞**：239
+**观看量**：约 8.5万 | 点赞：239
+
+---
+
+### 视频嵌入
+
+<!-- 方式1：点击缩略图跳转（最稳定） -->
+[![荒野獨居丹麥第十季全集精講](https://img.youtube.com/vi/OMTJprBsDg4/maxresdefault.jpg)](https://www.youtube.com/watch?v=OMTJprBsDg4)
+
+> 点击上方图片即可在 YouTube 观看完整视频
+
+<br>
+
+<!-- 方式2：尝试 iframe 嵌入（部分环境可直接播放） -->
+<iframe width="800" height="450" src="https://www.youtube.com/embed/OMTJprBsDg4" title="荒野獨居丹麥第十季全集精講" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
 ---
 
@@ -42,4 +54,4 @@
 
 ---
 
-**说明**：此文件仅整理视频信息与时间轴，方便收藏与参考。完整内容请前往 YouTube 观看原视频。
+**说明**：此页面整理了视频信息与时间轴。完整内容请点击上方缩略图或直接前往 YouTube 观看。
